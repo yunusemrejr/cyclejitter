@@ -1,0 +1,13 @@
+[package]
+name = "cyclejitter"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+license = "MIT"
+authors = ["Yunus Emre Vurgun", "Fable 5.2"]
+
+[dependencies]
+plantbench = { git = "https://github.com/yunusemrejr/plantbench", tag = "v0.1.2" }
+
+[build-dependencies]
+cc = "1"
