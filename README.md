@@ -2,6 +2,8 @@
 
 cyclejitter reads a recording of a machine's network traffic and shows whether its devices are talking to each other on time.
 
+In technical terms: cycle time, jitter and lost frames of PROFINET RT, EtherNet/IP and Modbus/TCP connections, from a Wireshark capture (pcap or pcapng).
+
 ## The problem, explained simply
 
 Musicians in an orchestra stay together because everyone follows the same beat. The devices of a machine do the same: the controller and its sensors, valves and drives exchange a message every few thousandths of a second, always in the same rhythm. When a network switch is overloaded or a cable is starting to fail, some messages arrive late or not at all. The machine stops with a "communication fault", and by the time someone opens the cabinet everything works again. The usual way to investigate is to record the traffic and read through millions of messages by hand. cyclejitter reads the recording, finds every rhythmic conversation in it without being told what to look for, and reports for each one how steady the rhythm is, how many messages were lost, and at what moments.
